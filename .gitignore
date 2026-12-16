@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Lokale Datenbanken und Einstellungen mit Zugangsdaten
+*.db
+*.db-shm
+*.db-wal
+.env
+appsettings.*.json
